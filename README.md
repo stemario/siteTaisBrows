@@ -1,2 +1,1 @@
-# siteTaisBrows
-Site profissional 
+Trabalho realizado a fim de desenvolver um site de divulgação dos trabalhos da profissional Tais Carla, o site está sendo desenvolvido com a estrutura em html, a estilização em css e a interação baseada em javascript. Site terá foco na responsividade, sendo ele utilizavel em desktop e smartphone.
